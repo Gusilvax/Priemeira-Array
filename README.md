@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 🇧🇷 Português
 Reseinha 🚗
 Este projeto consiste em um exercício prático de manipulação de arrays, desenvolvido em JavaScript, utilizando uma situação fictícia e descontraída para simular uma viagem entre amigos.
