@@ -26,7 +26,7 @@ Practice fundamental array concepts, data organization, and manipulation through
 🛠️ Technologies
 - Java
 - Arrays
-=======
+
 # Priemeira-Array
 Este repositório é um resultado de um estudo/treino que fiz montando um array
 >>>>>>> 82aaf4f5b055c476e7b48ee10aa4b7923b767ef7
